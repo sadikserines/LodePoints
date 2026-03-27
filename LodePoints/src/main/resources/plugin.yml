@@ -1,0 +1,15 @@
+name: LodePoints
+version: '1.0'
+main: me.sase.lodePoints.LodePoints
+api-version: '1.21'
+authors: [ Auzaels ]
+
+commands:
+  lodepoint:
+    description: LodePoints command.
+    usage: /lodepoint <name|rename|cancel> [name]
+    aliases: [lopo]
+permissions:
+  lodePoints.use:
+    description: Permission to use the LodePoints system
+    default: true
